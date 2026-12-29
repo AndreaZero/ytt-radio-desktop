@@ -1,4 +1,4 @@
-# Regole di sviluppo – Background Audio
+# Regole di sviluppo – ytt-radio-desktop
 
 - Progetto personale Windows 11, evoluzione incrementale per task piccoli e isolati.
 - Mantenere separati UI React e motore Rust/MPV.

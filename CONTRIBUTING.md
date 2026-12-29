@@ -4,7 +4,7 @@
 
 ## English
 
-Open an [issue](https://github.com/AndreaZero/twitch-yt-radio/issues) for a concrete bug or proposed change. Include reproduction steps, expected/actual behavior, Windows and dependency versions, and sanitized error output. Submit small pull requests explaining the problem, change, and checks actually run. Update both documentation languages when changing setup or user-facing behavior.
+Open an [issue](https://github.com/AndreaZero/ytt-radio-desktop/issues) for a concrete bug or proposed change. Include reproduction steps, expected/actual behavior, Windows and dependency versions, and sanitized error output. Submit small pull requests explaining the problem, change, and checks actually run. Update both documentation languages when changing setup or user-facing behavior.
 
 Read [architecture and constraints](docs/ARCHITECTURE.en.md). Preserve the separation between React and validated Rust commands, audio-only behavior, and stopping automatic queue advancement on errors. Avoid unnecessary dependencies and repeated build/test cycles.
 
@@ -28,7 +28,7 @@ Before claiming Windows playback works, record which of these manual checks you 
 
 ## Italiano
 
-Apri una [issue](https://github.com/AndreaZero/twitch-yt-radio/issues) per un bug concreto o una proposta. Includi passi per riprodurre, comportamento previsto/effettivo, versioni Windows e dipendenze ed errori ripuliti da dati privati. Invia pull request piccole che spieghino problema, modifica e verifiche realmente eseguite. Aggiorna entrambe le lingue quando cambiano configurazione o comportamento visibile.
+Apri una [issue](https://github.com/AndreaZero/ytt-radio-desktop/issues) per un bug concreto o una proposta. Includi passi per riprodurre, comportamento previsto/effettivo, versioni Windows e dipendenze ed errori ripuliti da dati privati. Invia pull request piccole che spieghino problema, modifica e verifiche realmente eseguite. Aggiorna entrambe le lingue quando cambiano configurazione o comportamento visibile.
 
 Leggi [architettura e vincoli](docs/ARCHITECTURE.it.md). Conserva la separazione tra React e comandi Rust validati, la riproduzione solo audio e il blocco dell'avanzamento automatico in caso di errore. Evita dipendenze superflue e cicli ripetitivi di build/test.
 

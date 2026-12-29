@@ -94,11 +94,11 @@ The app requires each `--version` probe to exit successfully. `Get-Command` only
 ## Get the source
 
 ```powershell
-git clone https://github.com/AndreaZero/twitch-yt-radio.git
+git clone https://github.com/AndreaZero/ytt-radio-desktop.git
 ```
 
 ```powershell
-cd twitch-yt-radio
+cd ytt-radio-desktop
 ```
 
 ```powershell
@@ -125,14 +125,18 @@ From the repository root:
 npm run tauri build
 ```
 
-Open the installer `.exe` in `src-tauri\target\release\bundle\nsis\` using File Explorer. The current product name is **Background Audio**; the standalone executable is `src-tauri\target\release\background-audio.exe`.
+Open the installer `.exe` in `src-tauri\target\release\bundle\nsis\` using File Explorer. The standalone executable is `src-tauri\target\release\ytt-radio-desktop.exe`.
+
+**Upgrading from an earlier name**
+
+Windows lists the renamed app separately. Quit the old player from the tray, uninstall that copy without selecting the option to delete app data, then run the new setup under the same Windows account. Both versions use the same local profile.
 
 Media tools are **not embedded**: use the first-launch wizard described above. No app code signing or auto-update service is configured; Windows may warn about an unsigned local installer. These commands do not publish a GitHub release.
 
 If the app still inherits an old PATH, quit it from the tray, refresh PATH above, then launch from the same PowerShell session at the repository root:
 
 ```powershell
-& '.\src-tauri\target\release\background-audio.exe'
+& '.\src-tauri\target\release\ytt-radio-desktop.exe'
 ```
 
 Verify the new installer and real playback on Windows using the [manual checklist](../CONTRIBUTING.md#english).

@@ -368,7 +368,7 @@ mod tests {
 
     #[test]
     fn missing_executable_is_not_detected() {
-        assert!(resolve("background-audio-nonexistent-dependency-7f42").is_err());
+        assert!(resolve("ytt-radio-desktop-nonexistent-dependency-7f42").is_err());
     }
 
     #[test]

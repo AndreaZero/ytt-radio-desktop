@@ -232,7 +232,7 @@ fn do_start(
         return Err("Avvio annullato: riproduzione cambiata o arrestata".into());
     }
     let generation = player.generation.wrapping_add(1);
-    let pipe_name = format!("background_audio_{}_{}", std::process::id(), generation);
+    let pipe_name = format!("ytt_radio_desktop_{}_{}", std::process::id(), generation);
     let pipe_path = format!(r"\\.\pipe\{}", pipe_name);
     let clamped_volume = volume.min(100);
     command.args([
@@ -517,9 +517,9 @@ pub fn run() {
                 .default_window_icon()
                 .ok_or("Icona applicazione mancante")?
                 .clone();
-            TrayIconBuilder::with_id("background-audio")
+            TrayIconBuilder::with_id(env!("CARGO_PKG_NAME"))
                 .icon(icon)
-                .tooltip("Background Audio")
+                .tooltip(env!("CARGO_PKG_NAME"))
                 .menu(&menu)
                 .on_menu_event(|app, event| match event.id().as_ref() {
                     "show" => {
@@ -567,5 +567,5 @@ pub fn run() {
             }
         })
         .run(tauri::generate_context!())
-        .expect("Impossibile avviare Background Audio");
+        .expect("Impossibile avviare ytt-radio-desktop");
 }

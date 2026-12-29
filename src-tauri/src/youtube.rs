@@ -438,7 +438,7 @@ async fn callback(listener: TcpListener, expected: &str) -> Result<String, Strin
                     .any(|(k, v)| k == "state" && v == expected)
         });
         let body = if valid {
-            "Autorizzazione ricevuta. Torna a Background Audio per completare l'accesso."
+            "Autorizzazione ricevuta. Torna a ytt-radio-desktop per completare l'accesso."
         } else {
             "Richiesta non valida. Torna all'app e riprova."
         };

@@ -7,7 +7,7 @@ pub fn ensure_webview() -> bool {
     if tauri::webview_version().is_ok() {
         return true;
     }
-    let title: Vec<u16> = "Background Audio · configurazione iniziale"
+    let title: Vec<u16> = "ytt-radio-desktop · configurazione iniziale"
         .encode_utf16()
         .chain(Some(0))
         .collect();
@@ -60,7 +60,7 @@ fn install_webview() -> Result<(), String> {
     };
     use windows_sys::Win32::Security::WinTrust::*;
     let directory = std::env::temp_dir().join(format!(
-        "background-audio-webview-{}-{}",
+        "ytt-radio-desktop-webview-{}-{}",
         std::process::id(),
         SystemTime::now()
             .duration_since(UNIX_EPOCH)

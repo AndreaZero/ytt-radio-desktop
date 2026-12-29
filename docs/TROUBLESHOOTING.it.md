@@ -49,7 +49,7 @@ Ricarica il PATH della sessione con il primo comando, poi prova i tre comandi `-
 I processi ereditano il PATH dal processo che li avvia. Chiudere solo la finestra lascia il player attivo nella tray. Scegli **Esci** dal menu tray, aggiorna il PATH di PowerShell e avvia l'app compilata da quel terminale nella cartella principale della repository:
 
 ```powershell
-& '.\src-tauri\target\release\background-audio.exe'
+& '.\src-tauri\target\release\ytt-radio-desktop.exe'
 ```
 
 Per lo sviluppo usa invece `npm run tauri dev` nello stesso terminale. Anche disconnettersi e riconnettersi a Windows aggiorna l'ambiente desktop. **Aggiorna** nelle impostazioni ripete la diagnostica ma non ricarica l'ambiente del processo attivo.

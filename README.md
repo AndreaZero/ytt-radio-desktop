@@ -1,4 +1,4 @@
-# twitch-yt-radio
+# ytt-radio-desktop
 
 [English](README.md) | [Italiano](README.it.md)
 
@@ -6,7 +6,7 @@ A compact Windows 11 desktop player for **YouTube and Twitch, with audio-only or
 
 **Status:** personal MVP, version 0.1.0. Source code only: there are no published releases or downloadable installers. Build a local Windows installer using the [installation guide](docs/INSTALL.en.md).
 
-The current application is displayed as **Background Audio**. The interface and playback errors are currently in Italian; documentation is available in English and Italian.
+The interface and playback errors are in Italian. Documentation is available in English and Italian.
 
 ## Features
 
@@ -35,11 +35,11 @@ The current application is displayed as **Background Audio**. The interface and 
 Install the [Windows prerequisites and playback dependencies](docs/INSTALL.en.md), then execute each command separately in PowerShell:
 
 ```powershell
-git clone https://github.com/AndreaZero/twitch-yt-radio.git
+git clone https://github.com/AndreaZero/ytt-radio-desktop.git
 ```
 
 ```powershell
-cd twitch-yt-radio
+cd ytt-radio-desktop
 ```
 
 ```powershell

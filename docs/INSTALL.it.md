@@ -8,7 +8,7 @@ Non ci sono release pubblicate. Compila il sorgente localmente e avvia l'install
 
 Per usare l'app compilata non servono Git, Node, Python, Rust o Visual Studio. Questi strumenti servono soltanto allo sviluppo.
 
-- **Installer NSIS:** installazione per utente; se manca WebView2, il setup scarica e apre il bootstrapper Microsoft. Dopo l'installazione avvia Background Audio: se mancano componenti multimediali si apre la configurazione guidata nelle impostazioni.
+- **Installer NSIS:** installazione per utente; se manca WebView2, il setup scarica e apre il bootstrapper Microsoft. Al primo avvio di **ytt-radio-desktop**, se mancano componenti multimediali si apre la configurazione guidata nelle impostazioni.
 - **Solo EXE:** può essere avviato direttamente. Se WebView2 manca, una finestra nativa propone di scaricarlo da Microsoft e avviare l'installazione, verificando prima la firma Windows. Se download/installazione falliscono, viene aperta la pagina ufficiale con istruzioni per riprovare. Quando WebView2 è disponibile parte la stessa guida dell'app installata.
 - **Installa mancanti:** installa in sequenza MPV (`shinchiro.mpv`), yt-dlp (`yt-dlp.yt-dlp`), Streamlink (`Streamlink.Streamlink`), FFmpeg/FFprobe (`Gyan.FFmpeg.Essentials`) e Deno (`DenoLand.Deno`), saltando ciò che è già utilizzabile. Gli installer sono quelli del catalogo WinGet, non copie incorporate. Il pulsante accetta le condizioni WinGet/pacchetti; Windows può richiedere autorizzazioni. Non vengono ignorati hash o controlli di sicurezza.
 - Se WinGet manca, la guida apre **App Installer** Microsoft. Installalo/aggiornalo e premi **Rileva di nuovo**. Se Store o criteri aziendali impediscono l'installazione, ogni componente ha il proprio sito ufficiale e un campo per un eseguibile locale già estratto/installato. Per FFmpeg serve anche FFprobe nella stessa cartella.
@@ -96,11 +96,11 @@ L'app richiede che ogni verifica `--version` termini senza errori. `Get-Command`
 ## Scarica il sorgente
 
 ```powershell
-git clone https://github.com/AndreaZero/twitch-yt-radio.git
+git clone https://github.com/AndreaZero/ytt-radio-desktop.git
 ```
 
 ```powershell
-cd twitch-yt-radio
+cd ytt-radio-desktop
 ```
 
 ```powershell
@@ -127,14 +127,18 @@ Dalla cartella principale della repository:
 npm run tauri build
 ```
 
-Apri da Esplora file l'installer `.exe` in `src-tauri\target\release\bundle\nsis\`. Il prodotto attuale si chiama **Background Audio**; l'eseguibile della build è `src-tauri\target\release\background-audio.exe`.
+Apri da Esplora file l'installer `.exe` in `src-tauri\target\release\bundle\nsis\`. L'eseguibile della build è `src-tauri\target\release\ytt-radio-desktop.exe`.
+
+**Aggiornamento dalla versione con il nome precedente**
+
+Windows elenca la nuova app separatamente. Esci dal vecchio player dal menu della barra di sistema, disinstallalo lasciando deselezionata la rimozione dei dati e avvia il nuovo installer con lo stesso account Windows. Le due versioni usano lo stesso profilo locale.
 
 I tool multimediali **non sono incorporati**: al primo avvio usa la guida descritta sopra. Firma del codice dell'app e aggiornamento automatico non sono configurati; Windows può mostrare un avviso per un installer locale non firmato. Questi comandi non pubblicano una release GitHub.
 
 Se l'app eredita ancora il vecchio PATH, esci dalla tray, aggiorna il PATH come sopra e avviala dalla stessa sessione PowerShell nella cartella principale:
 
 ```powershell
-& '.\src-tauri\target\release\background-audio.exe'
+& '.\src-tauri\target\release\ytt-radio-desktop.exe'
 ```
 
 Verifica il nuovo installer e la riproduzione reale su Windows con la [checklist manuale](../CONTRIBUTING.md#italiano).

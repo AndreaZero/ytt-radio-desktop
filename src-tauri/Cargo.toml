@@ -1,12 +1,12 @@
 [package]
-name = "background-audio"
+name = "ytt-radio-desktop"
 version = "0.1.0"
 description = "Player compatto audio e video per YouTube e Twitch"
 authors = ["Andrea"]
 edition = "2021"
 
 [lib]
-name = "background_audio_lib"
+name = "ytt_radio_desktop_lib"
 crate-type = ["staticlib", "cdylib", "rlib"]
 
 [build-dependencies]

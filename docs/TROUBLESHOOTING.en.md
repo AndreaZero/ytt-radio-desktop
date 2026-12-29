@@ -49,7 +49,7 @@ Refresh the session PATH using the first command again, then test all three `--v
 Processes inherit PATH from their parent at startup. Closing only the player window leaves it alive in the tray. Choose **Esci** in the tray menu, refresh PowerShell's PATH, and launch the built app from that terminal at the repository root:
 
 ```powershell
-& '.\src-tauri\target\release\background-audio.exe'
+& '.\src-tauri\target\release\ytt-radio-desktop.exe'
 ```
 
 For development use `npm run tauri dev` in that terminal instead. A full Windows sign-out/sign-in also refreshes the desktop environment. In settings, **Aggiorna** repeats dependency checks but does not reload the running process environment.

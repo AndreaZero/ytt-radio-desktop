@@ -47,7 +47,7 @@ Pause, volume, start and stop emit recorded playback snapshots so controls in bo
 - Queue, volume and preferred mode live in WebView2 `localStorage`; no cloud synchronization. An active backend snapshot takes precedence after a UI reload.
 - Closing the main window hides it and any embedded video. A detached video remains visible; closing it reinserts it and shows the widget. Stop or audio mode closes the popout and exits fullscreen. Normal queue advancement preserves video placement. Tray Quit kills MPV and exits.
 - Video placement defaults to embedded on every app launch. The selected audio/video mode remains persisted; no existing audio preference is silently changed to video.
-- Existing internal identifiers (`background-audio`, `background_audio_lib`, and `dev.andreazero.backgroundaudio`) are retained. The public repository name is `twitch-yt-radio`.
+- The app, npm package, Cargo package and GitHub repository share the name `ytt-radio-desktop`. The Tauri identifier (`dev.andreazero.backgroundaudio`), WebView2 storage keys (`background-audio:*`) and Windows credential targets stay unchanged so existing profiles can reuse their settings, queue and sign-ins.
 - Packaging does not include external playback binaries or publish releases.
 
 ## Development constraints

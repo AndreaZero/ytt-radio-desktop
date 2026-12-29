@@ -51,7 +51,7 @@ Le finestre `controls-main` e `controls-video` vengono create al primo uso del v
 - Playlist, volume e modalità preferita risiedono in `localStorage` WebView2; nessuna sincronizzazione cloud. Dopo un reload UI prevale lo snapshot del motore attivo.
 - Chiudere la finestra principale nasconde anche il video integrato. Il video staccato resta visibile; chiuderlo lo reinserisce e mostra il widget. Stop o modalità audio chiudono il popout ed escono da schermo intero. L'avanzamento normale della playlist conserva la posizione del video. Esci dalla tray termina MPV e l'app.
 - A ogni avvio il video parte integrato. La modalità audio/video resta salvata; una preferenza audio esistente non viene cambiata silenziosamente in video.
-- Gli identificatori interni esistenti (`background-audio`, `background_audio_lib`, `dev.andreazero.backgroundaudio`) sono mantenuti. Il nome della repository pubblica è `twitch-yt-radio`.
+- App, pacchetti npm e Cargo e repository GitHub hanno lo stesso nome, `ytt-radio-desktop`. Per riutilizzare impostazioni, coda e accessi dei profili esistenti restano invariati l’identificatore Tauri (`dev.andreazero.backgroundaudio`), le chiavi WebView2 (`background-audio:*`) e i nomi delle credenziali Windows.
 - Il packaging non include eseguibili delle dipendenze audio e non pubblica release.
 
 ## Vincoli di sviluppo
